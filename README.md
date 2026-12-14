@@ -1,6 +1,6 @@
 # d3syn
 
-**MCA Student | BCA Graduate | CPT and eJPT Certified | Cybersecurity & Penetration Testing**
+**MCA Student | BCA Graduate | CPT and eJPT Certified**
 
 I am currently pursuing an MCA after completing my BCA, with a focus on cybersecurity and penetration testing. I am developing practical skills through certification-led learning and hands-on work.
 
