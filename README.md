@@ -1,14 +1,14 @@
-# d3syn
+# Cybersecurity & Software Development
 
-**MCA Student | BCA Graduate | CPT and eJPT Certified**
+**MCA Student | BCA Graduate | CPT & eJPT Certified**
 
-I am currently pursuing an MCA after completing my BCA, with a focus on cybersecurity and penetration testing. I am developing practical skills through certification-led learning and hands-on work.
+I am an MCA student and BCA graduate developing practical skills in cybersecurity and penetration testing through certification-led learning and hands-on work. I also build a strong programming foundation through Python, C, and web development coursework.
 
 ## Focus areas
 
 - Cybersecurity and penetration testing
 - Python and C programming
-- Web fundamentals with HTML
+- Web development fundamentals
 
 ## Certifications
 
@@ -17,13 +17,13 @@ I am currently pursuing an MCA after completing my BCA, with a focus on cybersec
 
 ## Selected coursework
 
-- [Advance Data Structure](https://github.com/d3syn/Advance_Data_Structure) — C coursework and practice
-- [Python Lab](https://github.com/d3syn/Python_Lab) — Python programming exercises
-- [Web Programming Lab](https://github.com/d3syn/Web_Programming_lab) — HTML exercises
+- [Advanced Data Structures](https://github.com/d3syn/Advance_Data_Structure) — C programs covering data structures and algorithms
+- [Python Lab](https://github.com/d3syn/Python_Lab) — Python programming exercises across five cycles
+- [Web Programming Lab](https://github.com/d3syn/Web_Programming_lab) — HTML, CSS, JavaScript, PHP, and MySQL exercises
 
 ## Current focus
 
-Strengthening my cybersecurity and penetration-testing skills while continuing to develop my programming fundamentals.
+Strengthening cybersecurity and penetration-testing skills while building practical software development experience.
 
 ## Connect
 
