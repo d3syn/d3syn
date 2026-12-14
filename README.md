@@ -1,16 +1,30 @@
-## Hi there 👋
+# d3syn
 
-<!--
-**d3syn/d3syn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BCA Graduate | CPT and eJPT Certified | Cybersecurity & Penetration Testing**
 
-Here are some ideas to get you started:
+I am a BCA graduate focused on cybersecurity and penetration testing. I am building on my programming background through certification-led learning and hands-on practice.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus areas
+
+- Cybersecurity and penetration testing
+- Python and C programming
+- Web fundamentals with HTML
+
+## Certifications
+
+- Certified Penetration Tester (CPT)
+- eJPT
+
+## Selected coursework
+
+- [Advance Data Structure](https://github.com/d3syn/Advance_Data_Structure) — C coursework and practice
+- [Python Lab](https://github.com/d3syn/Python_Lab) — Python programming exercises
+- [Web Programming Lab](https://github.com/d3syn/Web_Programming_lab) — HTML exercises
+
+## Current focus
+
+Strengthening my cybersecurity and penetration-testing skills while continuing to develop my programming fundamentals.
+
+## Connect
+
+- [GitHub repositories](https://github.com/d3syn?tab=repositories)
